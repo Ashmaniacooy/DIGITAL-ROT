@@ -1,0 +1,1561 @@
+# ART STYLE ARCHIVE
+
+## PURPOSE
+
+**ART STYLE ARCHIVE** — коллекция художественных стилей и способов визуального исполнения, используемых в системе **DIGITAL ROT**.
+
+Архив хранит не отдельные эстетики, персонажей или композиции, а именно **художественную форму изображения**: манеру рисовки, технику рендера, тип линий, характер заливки, печатную обработку, работу со светом, фактуру и визуальный способ подачи.
+
+Стиль может использоваться самостоятельно или комбинироваться с другими элементами системы:
+
+* AESTHETIC
+* SKIN / CLOTHING
+* LOCATION
+* LAYOUT
+* DIGITAL ROT BLOCK LIBRARY
+* TRANSPORT
+* TEMPLATE CONSTRUCTOR
+
+Один художественный стиль может иметь несколько технических вариантов. В таком случае основной стиль хранится как родительская запись, а близкие исполнения оформляются как подпункты.
+
+---
+
+# ART STYLE #001 — Occult Broadcast / Ritual Interface
+
+**REFERENCE:** 1.jpg
+
+**DESCRIPTION:**
+Графический стиль аналогового оккультного вещания, совмещающий эстетику архивного телевидения, ритуальную графику и технический интерфейс. Изображение строится преимущественно на чёрном, белом и сером с редкими красными акцентами. Используются крупная типографика, технические обозначения, шум, царапины, помехи и следы старого медианосителя.
+
+**VISUAL CHARACTERISTICS:**
+
+* аналоговая телевизионная графика;
+* оккультная символика;
+* монохромная основа;
+* красные акценты;
+* техническая типографика;
+* шум и помехи;
+* царапины и повреждения изображения;
+* архивная / broadcast-подача.
+
+---
+
+# ART STYLE #002 — Occult Gothic Engraving
+
+**REFERENCE:** 2.jpg
+
+**DESCRIPTION:**
+Детализированная готическая гравюра с оккультной направленностью. Изображение строится на тонкой линейной работе, плотной штриховке и высокой детализации.
+
+**VISUAL CHARACTERISTICS:**
+
+* гравюрная техника;
+* тонкие линии;
+* плотная штриховка;
+* чёрно-белая основа;
+* готическая детализация;
+* оккультные мотивы.
+
+---
+
+# ART STYLE #003 — Selective Color Gothic Photography
+
+**REFERENCE:** 3.jpg
+
+**DESCRIPTION:**
+Тёмная фотографическая обработка с преимущественно монохромным изображением и изолированными насыщенными цветными объектами.
+
+**VISUAL CHARACTERISTICS:**
+
+* фотографическая основа;
+* преимущественно чёрно-белое изображение;
+* локальный цветовой акцент;
+* высокая контрастность;
+* готическая атмосфера;
+* визуальное выделение отдельных объектов цветом.
+
+---
+
+# ART STYLE #004 — Gothic Tarot Illustration
+
+**REFERENCE:** 4.jpg
+
+**DESCRIPTION:**
+Иллюстративная манера, основанная на визуальном языке готических карт Таро. Композиция подчёркивает символичность изображения, декоративную рамку и орнаментальную детализацию.
+
+**VISUAL CHARACTERISTICS:**
+
+* готическая иллюстрация;
+* таро-композиция;
+* декоративные рамки;
+* символические элементы;
+* орнаментальность;
+* детализированная линейная работа.
+
+---
+
+# ART STYLE #005 — Dark Gothic Fantasy Illustration
+
+**REFERENCE:** 5.jpg
+
+**DESCRIPTION:**
+Тёмная фэнтезийная иллюстрация с готическим визуальным языком, глубокими тенями и мрачной атмосферой.
+
+**VISUAL CHARACTERISTICS:**
+
+* gothic fantasy;
+* глубокие тени;
+* тёмная цветовая гамма;
+* детализированная иллюстративная подача;
+* мрачная атмосфера.
+
+---
+
+# ART STYLE #006 — Detailed Fantasy Environment Illustration
+
+**REFERENCE:** 6.jpg
+
+**DESCRIPTION:**
+Детализированная фэнтезийная иллюстрация окружения с акцентом на архитектуру, природные элементы и пространственную глубину.
+
+**VISUAL CHARACTERISTICS:**
+
+* детализированное окружение;
+* фэнтезийная архитектура;
+* выраженная перспектива;
+* глубина пространства;
+* большое количество мелких визуальных деталей.
+
+---
+
+# ART STYLE #007 — Vibrant Fantasy Nightscape
+
+**REFERENCE:** 7.jpg
+
+**DESCRIPTION:**
+Яркая фэнтезийная ночная сцена с насыщенным освещением и выразительным контрастом между тёмным окружением и светящимися элементами.
+
+**VISUAL CHARACTERISTICS:**
+
+* ночная фэнтезийная сцена;
+* насыщенные цвета;
+* яркие источники света;
+* контраст тёмного и светлого;
+* атмосферное освещение.
+
+---
+
+# ART STYLE #008 — Pastel Fantasy Landscape
+
+**REFERENCE:** 8.jpg
+
+**DESCRIPTION:**
+Мягкая фэнтезийная пейзажная иллюстрация с пастельной цветовой палитрой и плавной передачей света.
+
+**VISUAL CHARACTERISTICS:**
+
+* пастельные цвета;
+* мягкие переходы;
+* фэнтезийный пейзаж;
+* лёгкое освещение;
+* мягкая атмосферная подача.
+
+---
+
+# ART STYLE #009 — Monochrome Architectural Illustration
+
+**REFERENCE:** 50.jpg
+
+**DESCRIPTION:**
+Монохромная архитектурная иллюстрация с акцентом на форму зданий, перспективу и графическую структуру.
+
+**VISUAL CHARACTERISTICS:**
+
+* архитектурная композиция;
+* монохром;
+* графическая детализация;
+* выраженная перспектива;
+* акцент на геометрии.
+
+### ART STYLE #009.1 — Dark Gothic Architectural Variant
+
+**REFERENCE:** 61.jpg
+
+**DESCRIPTION:**
+Более тёмный и готический вариант монохромной архитектурной иллюстрации с усиленной атмосферой и более мрачной растровой обработкой.
+
+**VISUAL CHARACTERISTICS:**
+
+* монохромная основа;
+* готическая архитектура;
+* тёмная тональность;
+* растровая фактура;
+* усиленные тени.
+
+---
+
+# ART STYLE #010 — Gothic Botanical Engraving
+
+**REFERENCE:** 10.jpg
+
+**DESCRIPTION:**
+Готическая ботаническая гравюра, сочетающая научную детализацию растений с декоративной и мрачной графикой.
+
+**VISUAL CHARACTERISTICS:**
+
+* ботаническая детализация;
+* гравюрная техника;
+* тонкая штриховка;
+* монохром;
+* готическая декоративность.
+
+---
+
+# ART STYLE #011 — Vibrant Sakura Fantasy Illustration
+
+**REFERENCE:** 11.jpg
+
+**DESCRIPTION:**
+Яркая фэнтезийная иллюстрация с сакурой и насыщенной цветовой подачей.
+
+**VISUAL CHARACTERISTICS:**
+
+* яркая палитра;
+* сакура;
+* фэнтезийная среда;
+* насыщенное освещение;
+* декоративная детализация.
+
+---
+
+# ART STYLE #012 — Gothic Pixel Art
+
+**REFERENCE:** 53.jpg
+
+**DESCRIPTION:**
+Пиксельная графика с готической и мрачной визуальной направленностью.
+
+**VISUAL CHARACTERISTICS:**
+
+* pixel art;
+* ограниченная пиксельная детализация;
+* готические мотивы;
+* контрастные свет и тени.
+
+### ART STYLE #012.1 — Monochrome Occult Pixel Art
+
+**REFERENCE:** 60.jpg
+
+**DESCRIPTION:**
+Монохромный вариант пиксельной графики с оккультной тематикой и минимальной цветовой палитрой.
+
+**VISUAL CHARACTERISTICS:**
+
+* pixel art;
+* монохром;
+* оккультные элементы;
+* жёсткая пиксельная структура;
+* высокий контраст.
+
+### ART STYLE #012.2 — Retro Windows Pixel Art
+
+**REFERENCE:** 65.jpg
+
+**DESCRIPTION:**
+Пиксельная графика с визуальным языком старых Windows-интерфейсов и ранней компьютерной графики.
+
+**VISUAL CHARACTERISTICS:**
+
+* ретро-компьютерная графика;
+* эстетика Windows;
+* пиксельная структура;
+* простые интерфейсные элементы;
+* ранняя цифровая визуальность.
+
+---
+
+# ART STYLE #013 — Gothic Graphic Illustration
+
+**REFERENCE:** 54.jpg
+
+**DESCRIPTION:**
+Графическая готическая иллюстрация с выразительными силуэтами, контрастом и декоративными элементами.
+
+**VISUAL CHARACTERISTICS:**
+
+* графическая подача;
+* готические мотивы;
+* контрастные массы;
+* декоративность;
+* выразительная композиция.
+
+---
+
+# ART STYLE #014 — Glitch VHS / Corrupted Media
+
+**REFERENCE:** 55.jpg
+
+**DESCRIPTION:**
+Стиль повреждённого VHS- и аналогового медиасигнала с визуальными артефактами, шумом и нарушением изображения.
+
+**VISUAL CHARACTERISTICS:**
+
+* VHS-искажения;
+* аналоговый шум;
+* scanlines;
+* цветовые смещения;
+* разрывы изображения;
+* повреждённая медиаподача.
+
+### ART STYLE #014.1 — Glitch VHS / Corrupted Media Variant
+
+**REFERENCE:** 56.jpg
+
+**DESCRIPTION:**
+Вариант того же VHS/glitch-подхода с другим распределением визуальных искажений и повреждений изображения.
+
+**VISUAL CHARACTERISTICS:**
+
+* VHS-эффекты;
+* цифровые и аналоговые артефакты;
+* нарушение изображения;
+* шум;
+* искажение цветовых каналов.
+
+### ART STYLE #014.2 — Occult Glitch Engraving
+
+**REFERENCE:** 57.jpg
+
+**DESCRIPTION:**
+Сочетание гравюрной оккультной графики с цифровыми повреждениями и glitch-искажениями.
+
+**VISUAL CHARACTERISTICS:**
+
+* гравюрная основа;
+* оккультная графика;
+* glitch;
+* цифровые повреждения;
+* контраст чёрного и светлого.
+
+### ART STYLE #014.3 — Occult Glitch Engraving Variant
+
+**REFERENCE:** 58.jpg
+
+**DESCRIPTION:**
+Вариант оккультной гравюры с выраженной цифровой деформацией изображения.
+
+**VISUAL CHARACTERISTICS:**
+
+* гравюрная штриховка;
+* оккультные мотивы;
+* glitch-слои;
+* цифровое искажение;
+* визуальный шум.
+
+### ART STYLE #014.4 — Occult Glitch Engraving Variant
+
+**REFERENCE:** 59.jpg
+
+**DESCRIPTION:**
+Ещё один вариант совмещения старой гравюрной эстетики с разрушением цифрового изображения.
+
+**VISUAL CHARACTERISTICS:**
+
+* гравюрная графика;
+* glitch;
+* повреждённые участки;
+* оккультная символика;
+* цифровой распад.
+
+---
+
+# ART STYLE #015 — Surreal Analog Occult Collage
+
+**REFERENCE:** 62.jpg
+
+**DESCRIPTION:**
+Сюрреалистический коллаж, использующий аналоговую фактуру, оккультные изображения и намеренно несовместимые визуальные элементы.
+
+**VISUAL CHARACTERISTICS:**
+
+* коллаж;
+* аналоговая фактура;
+* оккультные элементы;
+* сюрреализм;
+* визуальные наложения;
+* архивная обработка.
+
+---
+
+# ART STYLE #016 — Monochrome Gothic Anime Illustration
+
+**REFERENCE:** 63.jpg
+
+**DESCRIPTION:**
+Монохромная аниме-иллюстрация с готической направленностью, подчёркнутыми тенями и графической подачей.
+
+**VISUAL CHARACTERISTICS:**
+
+* anime;
+* монохром;
+* gothic;
+* выраженные тени;
+* графическая детализация.
+
+---
+
+# ART STYLE #017 — Windows Glitch Anime
+
+**REFERENCE:** 64.jpg
+
+**DESCRIPTION:**
+Аниме-изображение, стилизованное под старую компьютерную систему с Windows-интерфейсами и цифровыми ошибками.
+
+**VISUAL CHARACTERISTICS:**
+
+* anime;
+* ретро-Windows;
+* glitch;
+* интерфейсные элементы;
+* цифровые артефакты.
+
+---
+
+# ART STYLE #018 — Glitch Web Interface Art
+
+**REFERENCE:** 66.jpg
+
+**DESCRIPTION:**
+Художественная подача, основанная на визуальном языке старых веб-интерфейсов, HTML-элементов, цифрового шума и повреждённой веб-графики.
+
+**VISUAL CHARACTERISTICS:**
+
+* old web;
+* интерфейсная графика;
+* цифровой шум;
+* HTML/Web-визуальность;
+* glitch;
+* ранняя интернет-эстетика.
+
+---
+
+# ART STYLE #019 — Blue Analog Pixel Surrealism
+
+**REFERENCE:** 67.jpg
+
+**DESCRIPTION:**
+Сюрреалистическая пиксельная графика с холодной синей палитрой и аналоговой визуальной обработкой.
+
+**VISUAL CHARACTERISTICS:**
+
+* pixel art;
+* синяя палитра;
+* аналоговый шум;
+* сюрреализм;
+* цифровая ретро-фактура.
+
+---
+
+# ART STYLE #020 — Occult Data Corruption
+
+**REFERENCE:** 68.jpg
+
+**DESCRIPTION:**
+Оккультная графика, обработанная как повреждённые цифровые данные.
+
+**VISUAL CHARACTERISTICS:**
+
+* цифровая деградация;
+* оккультные символы;
+* data corruption;
+* артефакты;
+* разрушение исходного изображения.
+
+---
+
+# ART STYLE #021 — ASCII Terminal Art
+
+**REFERENCE:** 69.jpg
+
+**DESCRIPTION:**
+Графическая композиция, построенная при помощи ASCII-символов и визуального языка терминальных интерфейсов.
+
+**VISUAL CHARACTERISTICS:**
+
+* ASCII;
+* терминальная графика;
+* монохром;
+* символическая визуализация;
+* компьютерная эстетика.
+
+---
+
+# ART STYLE #022 — Dark Manga Collage Poster
+
+**REFERENCE:** 70.jpg
+
+**DESCRIPTION:**
+Тёмная манга-композиция в формате плаката/коллажа с несколькими визуальными слоями и печатной обработкой.
+
+**VISUAL CHARACTERISTICS:**
+
+* manga;
+* poster;
+* collage;
+* чёрно-белая графика;
+* печатная фактура;
+* многослойная композиция.
+
+### ART STYLE #022.1 — Distressed Anime Archive Poster
+
+**REFERENCE:** 71.jpg
+
+**DESCRIPTION:**
+Архивный аниме-плакат с состаренной печатной поверхностью, потёртостями и повреждённой графикой.
+
+**VISUAL CHARACTERISTICS:**
+
+* anime poster;
+* distressed texture;
+* архивная печать;
+* потёртости;
+* повреждённая бумага.
+
+---
+
+# ART STYLE #023 — Distressed Manga Editorial
+
+**REFERENCE:** 72.jpg
+
+**DESCRIPTION:**
+Манга-графика в редакционном формате с грубой печатной фактурой и визуальными следами старого издательского материала.
+
+**VISUAL CHARACTERISTICS:**
+
+* manga;
+* editorial;
+* печатная фактура;
+* distressed texture;
+* чёрно-белая графика.
+
+### ART STYLE #023.1 — Monochrome Anime Editorial
+
+**REFERENCE:** 73.jpg
+
+**DESCRIPTION:**
+Монохромная аниме-графика, оформленная как редакционный печатный материал.
+
+**VISUAL CHARACTERISTICS:**
+
+* anime;
+* editorial;
+* монохром;
+* печатная обработка;
+* графические поля.
+
+### ART STYLE #023.2 — Monochrome Manga Editorial Print
+
+**REFERENCE:** 74.jpg
+
+**DESCRIPTION:**
+Монохромная манга-графика с выраженной печатной текстурой и редакционной компоновкой.
+
+**VISUAL CHARACTERISTICS:**
+
+* manga;
+* монохром;
+* print texture;
+* editorial layout;
+* графическая печать.
+
+### ART STYLE #023.3 — Duotone Manga Editorial Print
+
+**REFERENCE:** 75.jpg
+
+**DESCRIPTION:**
+Редакционная манга-графика с ограниченной двухцветной палитрой и печатной фактурой.
+
+**VISUAL CHARACTERISTICS:**
+
+* manga;
+* duotone;
+* editorial print;
+* ограниченная палитра;
+* печатная текстура.
+
+---
+
+# ART STYLE #024 — Gothic Religious Engraving
+
+**REFERENCE:** 76.jpg
+
+**DESCRIPTION:**
+Готическая религиозная гравюра с высокой детализацией и традиционной линейной техникой.
+
+**VISUAL CHARACTERISTICS:**
+
+* engraving;
+* gothic;
+* религиозная символика;
+* плотная штриховка;
+* декоративная детализация.
+
+---
+
+# ART STYLE #025 — Pastel Luxury Anime Illustration
+
+**REFERENCE:** 77.jpg
+
+**DESCRIPTION:**
+Пастельная аниме-иллюстрация с ощущением роскошной редакционной или fashion-подачи.
+
+**VISUAL CHARACTERISTICS:**
+
+* pastel palette;
+* anime;
+* luxury/fashion presentation;
+* мягкое освещение;
+* чистая детализация.
+
+---
+
+# ART STYLE #026 — Gothic Blue Anime Illustration
+
+**REFERENCE:** 78.jpg
+
+**DESCRIPTION:**
+Готическая аниме-иллюстрация с доминирующей холодной синей цветовой гаммой.
+
+**VISUAL CHARACTERISTICS:**
+
+* anime;
+* gothic;
+* blue palette;
+* холодное освещение;
+* тёмные контрасты.
+
+---
+
+# ART STYLE #027 — Soft Fantasy Anime Illustration
+
+**REFERENCE:** 79.jpg
+
+**DESCRIPTION:**
+Мягкая фэнтезийная аниме-иллюстрация с плавным освещением и деликатной цветовой подачей.
+
+**VISUAL CHARACTERISTICS:**
+
+* anime;
+* fantasy;
+* soft rendering;
+* мягкое освещение;
+* плавные цветовые переходы.
+
+### ART STYLE #027.1 — Soft Fantasy Anime Variant
+
+**REFERENCE:** 80.jpg
+
+**DESCRIPTION:**
+Вариант мягкого фэнтезийного аниме-рендера с близкой техникой исполнения и отличающимся распределением света и цвета.
+
+**VISUAL CHARACTERISTICS:**
+
+* soft anime rendering;
+* fantasy;
+* мягкий свет;
+* плавные тени;
+* деликатная цветовая гамма.
+
+### ART STYLE #027.2 — Soft Violet Fantasy Anime
+
+**REFERENCE:** 81.jpg
+
+**DESCRIPTION:**
+Фиолетово-ориентированный вариант мягкой фэнтезийной аниме-иллюстрации.
+
+**VISUAL CHARACTERISTICS:**
+
+* anime;
+* fantasy;
+* мягкий рендер;
+* violet palette;
+* атмосферное освещение.
+
+---
+
+# ART STYLE #028 — Dramatic Semi-Realistic Fantasy Render
+
+**REFERENCE:** 82.jpg
+
+**DESCRIPTION:**
+Полуреалистичный фэнтезийный рендер с драматическим освещением и объёмной передачей формы.
+
+**VISUAL CHARACTERISTICS:**
+
+* semi-realistic;
+* fantasy;
+* объёмный рендер;
+* драматический свет;
+* выраженные тени.
+
+---
+
+# ART STYLE #029 — Vintage JDM Poster Illustration
+
+**REFERENCE:** 83.jpg
+
+**DESCRIPTION:**
+Иллюстративный стиль винтажных автомобильных плакатов, связанный с японской автомобильной культурой и печатной рекламной графикой.
+
+**VISUAL CHARACTERISTICS:**
+
+* JDM;
+* vintage poster;
+* автомобильная иллюстрация;
+* печатная фактура;
+* ретро-реклама.
+
+---
+
+# ART STYLE #030 — Gothic Painterly Manga Rendering
+
+**REFERENCE:** 84.jpg
+
+**DESCRIPTION:**
+Готический манга-рендер с полуреалистичной аниме-формой, мягкой живописной растушёвкой и приглушённой сумеречной палитрой.
+
+**VISUAL CHARACTERISTICS:**
+
+* manga/anime;
+* semi-realistic;
+* painterly shading;
+* muted twilight palette;
+* gothic atmosphere.
+
+---
+
+# ART STYLE #031 — Chromed Duotone Render
+
+**REFERENCE:** 85.jpg
+
+**DESCRIPTION:**
+Хромированный двухцветный рендер с выраженной металлической поверхностью и полутоновой печатной фактурой.
+
+**VISUAL CHARACTERISTICS:**
+
+* duotone;
+* metallic rendering;
+* chrome surfaces;
+* halftone texture;
+* графическая печатная обработка.
+
+---
+
+# ART STYLE #032 — Soft Warm Romantic Semi-Realism
+
+**REFERENCE:** 86.jpg
+
+**DESCRIPTION:**
+Мягкий полуреалистичный рендер с тёплым освещением и романтической цветовой атмосферой.
+
+**VISUAL CHARACTERISTICS:**
+
+* semi-realism;
+* soft rendering;
+* warm lighting;
+* приглушённые цвета;
+* мягкие переходы.
+
+---
+
+# ART STYLE #033 — Glossy Hyperrealistic CGI Render
+
+**REFERENCE:** 87.jpg
+
+**DESCRIPTION:**
+Глянцевый CGI-рендер с гиперреалистичной обработкой поверхности и выраженными блестящими частицами.
+
+**VISUAL CHARACTERISTICS:**
+
+* CGI;
+* hyperrealistic rendering;
+* glossy surfaces;
+* specular highlights;
+* glitter particles.
+
+---
+
+# ART STYLE #034 — Cinematic Portrait with Color Accent
+
+**REFERENCE:** 88.jpg
+
+**DESCRIPTION:**
+Кинематографический портрет с контролируемым цветовым акцентом внутри преимущественно сдержанной цветовой среды.
+
+**VISUAL CHARACTERISTICS:**
+
+* cinematic portrait;
+* controlled lighting;
+* isolated color accent;
+* глубокие тени;
+* фотографическая композиция.
+
+---
+
+# ART STYLE #035 — Glossy Anime Render
+
+**REFERENCE:** 89.jpg
+
+**DESCRIPTION:**
+Глянцевый аниме-рендер с сильными бликами и подчёркнутой гладкостью поверхностей.
+
+**VISUAL CHARACTERISTICS:**
+
+* anime;
+* glossy rendering;
+* specular highlights;
+* гладкие поверхности;
+* яркие световые блики.
+
+---
+
+# ART STYLE #036 — Glossy Metallic Armor Render
+
+**REFERENCE:** 90.jpg
+
+**DESCRIPTION:**
+Глянцевый цифровой рендер металлической брони с акцентом на отражение света и материальность поверхности.
+
+**VISUAL CHARACTERISTICS:**
+
+* metallic rendering;
+* armor;
+* glossy surfaces;
+* отражённый свет;
+* сильные блики.
+
+---
+
+# ART STYLE #037 — Selective Color Monochrome Illustration
+
+**REFERENCE:** 91.jpg
+
+**DESCRIPTION:**
+Иллюстративная композиция, построенная на монохромной основе с отдельными цветными элементами.
+
+**VISUAL CHARACTERISTICS:**
+
+* monochrome base;
+* isolated color;
+* графическая иллюстрация;
+* высокий контраст;
+* акцентирование отдельных элементов цветом.
+
+---
+
+# ART STYLE #038 — Warm Golden-Sepia Painterly Render
+
+**REFERENCE:** 92.jpg
+
+**DESCRIPTION:**
+Живописный цифровой рендер с тёплой золотистой и сепийной цветовой обработкой.
+
+**VISUAL CHARACTERISTICS:**
+
+* painterly rendering;
+* sepia;
+* golden lighting;
+* тёплая палитра;
+* мягкая живописная фактура.
+
+---
+
+# ART STYLE #039 — Black-White-Red Ink Graphic
+
+**REFERENCE:** 93.jpg
+
+**DESCRIPTION:**
+Контрастная графика на основе чёрного и белого с локальным красным цветом, выполненная в манере чернильной иллюстрации.
+
+**VISUAL CHARACTERISTICS:**
+
+* ink graphic;
+* black and white;
+* red accent;
+* высокая контрастность;
+* выразительная линия.
+
+---
+
+# ART STYLE #040 — Achromatic Sculptural Render
+
+**REFERENCE:** 94.jpg
+
+**DESCRIPTION:**
+Ахроматический объёмный рендер с визуальным ощущением скульптурной формы.
+
+**VISUAL CHARACTERISTICS:**
+
+* grayscale;
+* sculptural rendering;
+* объём;
+* сильный светотеневой рисунок;
+* минимальная цветность.
+
+---
+
+# ART STYLE #041 — Black-White Line Art with Digital Decay
+
+**REFERENCE:** 95.jpg
+
+**DESCRIPTION:**
+Чёрно-белая линейная графика, поверх которой наложены цифровые повреждения и признаки визуального распада.
+
+**VISUAL CHARACTERISTICS:**
+
+* line art;
+* black and white;
+* digital decay;
+* glitch-повреждения;
+* разрушение линий и изображения.
+
+---
+
+# ART STYLE #042 — Dark Cinematic Object Photography
+
+**REFERENCE:** 96.jpg
+
+**DESCRIPTION:**
+Тёмная кинематографическая предметная фотография с состаренной бумажной фактурой.
+
+**VISUAL CHARACTERISTICS:**
+
+* object photography;
+* cinematic lighting;
+* dark palette;
+* distressed paper texture;
+* глубокие тени.
+
+---
+
+# ART STYLE #043 — Deep Red-Black Dramatic Color Grading
+
+**REFERENCE:** 97.jpg
+
+**DESCRIPTION:**
+Драматическая цветокоррекция с доминированием глубоких красных и чёрных оттенков.
+
+**VISUAL CHARACTERISTICS:**
+
+* red-black palette;
+* dramatic grading;
+* глубокие тени;
+* насыщенный красный;
+* высокий контраст.
+
+---
+
+# ART STYLE #044 — Flat Cel-Fill + Dithering Portrait
+
+**REFERENCE:** 98.jpg
+
+**DESCRIPTION:**
+Портретная обработка, сочетающая плоские cel-заливки с точечной dithering-текстурой.
+
+**VISUAL CHARACTERISTICS:**
+
+* flat cel fill;
+* dithering;
+* графическая заливка;
+* точечная фактура;
+* портретная композиция.
+
+---
+
+# ART STYLE #045 — Retro-90s Cel Anime
+
+**REFERENCE:** 99.jpg
+
+**DESCRIPTION:**
+Аниме-рендер, стилизованный под телевизионную анимацию 1990-х годов с характерной плоской заливкой и плёночным зерном.
+
+**VISUAL CHARACTERISTICS:**
+
+* 1990s anime;
+* cel animation;
+* film grain;
+* ретро-палитра;
+* телевизионная анимационная эстетика.
+
+---
+
+# ART STYLE #046 — Purple-Teal Duotone Halftone
+
+**REFERENCE:** 100.jpg
+
+**DESCRIPTION:**
+Двухцветная фиолетово-бирюзовая обработка с выраженной полутоновой печатной фактурой.
+
+**VISUAL CHARACTERISTICS:**
+
+* purple/teal duotone;
+* halftone;
+* print texture;
+* ограниченная палитра;
+* графическая обработка.
+
+---
+
+# ART STYLE #047 — Monochrome Duotone Manga Panel Filter
+
+**REFERENCE:** 101.jpg
+
+**DESCRIPTION:**
+Монохромная двухтональная обработка, имитирующая печатную манга-панель.
+
+**VISUAL CHARACTERISTICS:**
+
+* manga panel;
+* duotone;
+* monochrome;
+* print filter;
+* контрастные массы.
+
+---
+
+# ART STYLE #048 — Vintage Ink Wash Character Illustration
+
+**REFERENCE:** 102.jpg
+
+**DESCRIPTION:**
+Винтажная иллюстрация персонажа с использованием чернильной размывки и выразительной ручной фактуры.
+
+**VISUAL CHARACTERISTICS:**
+
+* ink wash;
+* ручная графика;
+* мягкие растекания чернил;
+* винтажная фактура;
+* иллюстративная подача.
+
+---
+
+# ART STYLE #049 — Chunky Pixel Cyberpunk Render
+
+**REFERENCE:** 103.jpg
+
+**DESCRIPTION:**
+Пиксельный киберпанк-рендер с крупными пиксельными блоками и яркими цифровыми деталями.
+
+**VISUAL CHARACTERISTICS:**
+
+* chunky pixel art;
+* cyberpunk;
+* крупные пиксели;
+* яркие цифровые цвета;
+* высокая контрастность.
+
+---
+
+# ART STYLE #050 — Engraved Blueprint Ink Illustration
+
+**REFERENCE:** 104.jpg
+
+**DESCRIPTION:**
+Иллюстрация, совмещающая техническую эстетику чертежа с гравюрной линейной техникой.
+
+**VISUAL CHARACTERISTICS:**
+
+* blueprint;
+* engraving;
+* техническая графика;
+* тонкая штриховка;
+* схемная композиция.
+
+---
+
+# ART STYLE #051 — Weathered Poster Paper Texture
+
+**REFERENCE:** 105.jpg
+
+**DESCRIPTION:**
+Печатная визуальная обработка с выраженной фактурой состаренной, повреждённой и потёртой бумаги.
+
+**VISUAL CHARACTERISTICS:**
+
+* weathered paper;
+* poster texture;
+* потёртости;
+* пятна;
+* следы старения;
+* печатная фактура.
+
+---
+
+# ART STYLE #052 — Flat Two-Tone Screen-Print Poster
+
+**REFERENCE:** 106.jpg
+
+**DESCRIPTION:**
+Плакатная графика с плоскими цветовыми областями и ограниченной двухцветной screen-print обработкой.
+
+**VISUAL CHARACTERISTICS:**
+
+* screen print;
+* two-tone;
+* flat color;
+* poster graphic;
+* ограниченная палитра.
+
+---
+
+# ART STYLE #053 — Risograph Halftone Print Poster
+
+**REFERENCE:** 107.jpg
+
+**DESCRIPTION:**
+Плакатная графика, имитирующая ризографическую печать с характерной полутоновой структурой.
+
+**VISUAL CHARACTERISTICS:**
+
+* risograph;
+* halftone;
+* print texture;
+* смещение печатных слоёв;
+* плакатная композиция.
+
+---
+
+# ART STYLE #054 — Selective Color Grayscale Render
+
+**REFERENCE:** 108.jpg
+
+**DESCRIPTION:**
+Цветной объект или участок изображения выделяется на фоне преимущественно серого рендера.
+
+**VISUAL CHARACTERISTICS:**
+
+* grayscale;
+* selective color;
+* локальный цвет;
+* цифровой render;
+* контраст цветного и серого.
+
+---
+
+# ART STYLE #055 — Retro Sunset Anime Grain
+
+**REFERENCE:** 109.jpg
+
+**DESCRIPTION:**
+Ретро-аниме обработка с тёплым закатным светом и выраженным плёночным зерном.
+
+**VISUAL CHARACTERISTICS:**
+
+* retro anime;
+* sunset lighting;
+* film grain;
+* тёплая палитра;
+* аналоговая фактура.
+
+---
+
+# ART STYLE #056 — Monochrome with Rim Light Color Accent
+
+**REFERENCE:** 110.jpg
+
+**DESCRIPTION:**
+Преимущественно монохромное изображение, в котором цвет используется непосредственно в контровом свете по краям формы.
+
+**VISUAL CHARACTERISTICS:**
+
+* monochrome;
+* colored rim light;
+* контровое освещение;
+* локальный цвет;
+* высокий контраст.
+
+---
+
+# ART STYLE #057 — Marker Anime Illustration on Paper
+
+**REFERENCE:** 111.jpg
+
+**DESCRIPTION:**
+Аниме-иллюстрация, имитирующая традиционную работу маркерами на бумаге.
+
+**VISUAL CHARACTERISTICS:**
+
+* marker rendering;
+* paper texture;
+* видимые мазки;
+* традиционная иллюстративная подача;
+* anime.
+
+---
+
+# ART STYLE #058 — Clean Digital Anime Render with Moonlight
+
+**REFERENCE:** 112.jpg
+
+**DESCRIPTION:**
+Чистый цифровой аниме-рендер с холодным лунным освещением и аккуратной передачей формы.
+
+**VISUAL CHARACTERISTICS:**
+
+* clean digital anime;
+* moonlight;
+* холодное освещение;
+* мягкие тени;
+* чистые контуры.
+
+---
+
+# ART STYLE #059 — Raw Digital Anime Oil-Sketch Render
+
+**REFERENCE:** 113.jpg
+
+**DESCRIPTION:**
+Цифровой аниме-рендер с грубой живописной фактурой, напоминающей масляный набросок.
+
+**VISUAL CHARACTERISTICS:**
+
+* digital anime;
+* oil-sketch texture;
+* видимые мазки;
+* необработанная живописная поверхность;
+* выраженная фактура.
+
+---
+
+# ART STYLE #060 — Warm Digital Anime Render with Dappled Light
+
+**REFERENCE:** 114.jpg
+
+**DESCRIPTION:**
+Тёплый цифровой аниме-рендер с пятнами естественного света, проходящего через окружение.
+
+**VISUAL CHARACTERISTICS:**
+
+* digital anime;
+* warm light;
+* dappled lighting;
+* мягкие световые пятна;
+* естественная цветовая подача.
+
+---
+
+# ART STYLE #061 — Warm Digital Anime Render with Golden Lighting
+
+**REFERENCE:** 115.jpg
+
+**DESCRIPTION:**
+Цифровой аниме-рендер с выраженным золотистым источником света и тёплой цветовой обработкой.
+
+**VISUAL CHARACTERISTICS:**
+
+* digital anime;
+* golden lighting;
+* warm palette;
+* мягкие тени;
+* световой акцент.
+
+---
+
+# ART STYLE #062 — Clean Digital Anime Render with Soft Studio Light
+
+**REFERENCE:** 116.jpg
+
+**DESCRIPTION:**
+Чистый цифровой аниме-рендер с мягким студийным освещением и аккуратной обработкой поверхностей.
+
+**VISUAL CHARACTERISTICS:**
+
+* clean digital anime;
+* studio lighting;
+* soft shadows;
+* чистая поверхность;
+* контролируемое освещение.
+
+---
+
+# ART STYLE #063 — Clean Digital Anime Render with Sticker Outline
+
+**REFERENCE:** 117.jpg
+
+**DESCRIPTION:**
+Чистый аниме-рендер с выраженным контуром вокруг персонажа, создающим эффект стикера.
+
+**VISUAL CHARACTERISTICS:**
+
+* clean digital anime;
+* sticker outline;
+* чёткий внешний контур;
+* плоское отделение персонажа от фона;
+* аккуратный рендер.
+
+---
+
+# ART STYLE #064 — Wet Rainy Digital Render
+
+**REFERENCE:** 118.jpg
+
+**DESCRIPTION:**
+Цифровой рендер дождливой сцены с влажной атмосферой, размытием и зернистой визуальной обработкой.
+
+**VISUAL CHARACTERISTICS:**
+
+* rainy environment;
+* wet surfaces;
+* blur;
+* grain;
+* атмосферная глубина;
+* рассеянное освещение.
+
+---
+
+# ART STYLE #065 — Soft Pastel Digital Anime Render
+
+**REFERENCE:** 119.jpg
+
+**DESCRIPTION:**
+Мягкий цифровой аниме-рендер с пастельной палитрой и деликатной передачей света.
+
+**VISUAL CHARACTERISTICS:**
+
+* pastel palette;
+* digital anime;
+* soft rendering;
+* светлые оттенки;
+* мягкие переходы.
+
+---
+
+# ART STYLE #066 — Graphite Pencil Drawing with Dense Hatching
+
+**REFERENCE:** 120.jpg
+
+**DESCRIPTION:**
+Традиционный рисунок графитным карандашом с плотной штриховкой и выраженной ручной фактурой.
+
+**VISUAL CHARACTERISTICS:**
+
+* graphite;
+* pencil drawing;
+* dense hatching;
+* монохром;
+* ручная фактура.
+
+---
+
+# ART STYLE #067 — Top-Angle Digital Anime Render
+
+**REFERENCE:** 121.jpg
+
+**DESCRIPTION:**
+Цифровой аниме-рендер с выраженным видом сверху и мягким рассеянным освещением.
+
+**VISUAL CHARACTERISTICS:**
+
+* digital anime;
+* top-angle view;
+* diffuse lighting;
+* мягкие тени;
+* пространственная перспектива.
+
+---
+
+# ART STYLE #068 — Gouache-Like Painterly Landscape
+
+**REFERENCE:** 122.jpg
+
+**DESCRIPTION:**
+Пейзажная живописная обработка, напоминающая гуашь, с плоскими цветовыми пятнами и заметной материальностью мазка.
+
+**VISUAL CHARACTERISTICS:**
+
+* gouache-like rendering;
+* painterly landscape;
+* flat color patches;
+* ручная фактура;
+* матовая цветовая подача.
+
+---
+
+# ART STYLE #069 — Clean Bright Anime Promo Render
+
+**REFERENCE:** 123.jpg
+
+**DESCRIPTION:**
+Чистый яркий аниме-рендер с визуальной подачей рекламного или промо-изображения.
+
+**VISUAL CHARACTERISTICS:**
+
+* clean anime;
+* bright rendering;
+* promo art;
+* чистая композиция;
+* яркое освещение.
+
+---
+
+# ART STYLE #070 — Cinematic Digital Anime Render
+
+**REFERENCE:** 124.jpg
+
+**DESCRIPTION:**
+Кинематографический цифровой аниме-рендер с эффектом глубины резкости, боке и тёплым закатным освещением.
+
+**VISUAL CHARACTERISTICS:**
+
+* digital anime;
+* cinematic lighting;
+* bokeh;
+* sunset;
+* depth of field;
+* тёплая атмосфера.
+
+---
+
+# ART STYLE #071 — Monochrome Lavender Sketch
+
+**REFERENCE:** 125.jpg
+
+**DESCRIPTION:**
+Монохромный рисунок с лёгким лавандовым оттенком и плотной ручной штриховкой.
+
+**VISUAL CHARACTERISTICS:**
+
+* monochrome;
+* lavender tint;
+* sketch;
+* dense hatching;
+* ручная графика.
+
+---
+
+# ART STYLE #072 — Realistic Painterly Anime Background
+
+**REFERENCE:** 126.jpg
+
+**DESCRIPTION:**
+Живописный аниме-фон с повышенной реалистичностью окружающей среды и выразительным закатным освещением.
+
+**VISUAL CHARACTERISTICS:**
+
+* painterly background;
+* realistic environment;
+* anime background;
+* sunset lighting;
+* атмосферная глубина.
+
+---
+
+# ART STYLE #073 — Layered Cut-Paper Gothic Style
+
+**REFERENCE:** 127.jpg
+
+**DESCRIPTION:**
+Готическая композиция, визуально построенная из нескольких слоёв, напоминающих вырезанную бумагу.
+
+**VISUAL CHARACTERISTICS:**
+
+* cut-paper effect;
+* layered composition;
+* gothic;
+* плоские слои;
+* выраженные силуэты;
+* декоративная глубина.
+
+---
+
+# ART STYLE #074 — Glossy Digital Fantasy Render with Stained-Glass Light
+
+**REFERENCE:** 128.jpg
+
+**DESCRIPTION:**
+Глянцевый фэнтезийный цифровой рендер с цветным освещением, напоминающим свет через витраж.
+
+**VISUAL CHARACTERISTICS:**
+
+* glossy digital rendering;
+* fantasy;
+* stained-glass lighting;
+* цветные световые пятна;
+* отражающие поверхности;
+* насыщенное освещение.
+
+---
+
+# ART STYLE #075 — Pastel Japanese Street Nostalgia Photography
+
+**REFERENCE:** 129.jpg
+
+**DESCRIPTION:**
+Пастельная фотографическая обработка с эстетикой японской уличной ностальгии.
+
+**VISUAL CHARACTERISTICS:**
+
+* photography;
+* Japanese street aesthetic;
+* pastel grading;
+* ностальгическая обработка;
+* мягкие цвета;
+* повседневная городская среда.
+
+---
+
+# ART STYLE #076 — Night Silhouette Photography with Green Grading
+
+**REFERENCE:** 130.jpg
+
+**DESCRIPTION:**
+Ночная фотографическая композиция с силуэтами и характерной зелёной цветокоррекцией.
+
+**VISUAL CHARACTERISTICS:**
+
+* night photography;
+* silhouette;
+* green color grading;
+* тёмная экспозиция;
+* контраст света и силуэта.
+
+---
+
+# ART STYLE #077 — Monochrome Manga Light-Dark Mass Rendering
+
+**REFERENCE:** 131.jpg
+
+**DESCRIPTION:**
+Монохромная манга-обработка, в которой изображение строится на крупных контрастных массах света и тени.
+
+**VISUAL CHARACTERISTICS:**
+
+* manga;
+* monochrome;
+* large light/dark masses;
+* высокая контрастность;
+* графическая композиция;
+* выразительные силуэты.
+
+---
+
+## STRUCTURAL NOTES
+
+Архив организован по принципу:
+
+**основной художественный стиль → технически близкие варианты.**
+
+Подпункты используются только там, где исходные референсы действительно принадлежат одной визуальной семье, но отличаются способом исполнения.
+
+В частности:
+
+* `#009` → архитектурная монохромная семья;
+* `#012` → pixel-art семья;
+* `#014` → glitch / corrupted media семья;
+* `#022–#023` → manga/editorial/print семья;
+* `#027` → soft fantasy anime семья.
+
+При этом технически разные подходы намеренно сохранены отдельно. Например selective color, ink, graphite, risograph, screen-print, cel animation, CGI и различные виды digital anime rendering не объединяются только из-за общего внешнего впечатления.
+
+**Все исходные референсы сохранены в архиве; структурная переработка касается только организации записей и близких вариантов.**

@@ -1,144 +1,77 @@
-# DIGITAL-ROT
-DIGITAL ROT — a visual archive of characters, aesthetics, corrupted memories, and experimental combinations exploring digital decay, liminal spaces, glitch culture, and fragmented reality.
-DIGITAL ROT
+# DIGITAL ROT
 
-A visual archive of characters, aesthetics, memories, and fragments of a reality that was never meant to be preserved.
+**KOVILSKIY · PRJ-004**　/　**Completed / Archived**
 
-DIGITAL ROT is an experimental visual and narrative project built around the collision of characters, aesthetics, distorted memories, digital decay, liminal spaces, and fragmented reality.
+DIGITAL ROT — экспериментальный проект, посвящённый систематизации визуальных идей и созданию новых художественных образов посредством комбинирования независимых компонентов.
 
-The project treats visual ideas as components of a constantly expanding archive — characters can interact with aesthetics, aesthetics can alter meaning, and combinations can create stories that do not necessarily reveal themselves at first glance.
+Изначальная задумка заключалась в объединении персонажей и различных эстетических направлений для получения новых визуальных интерпретаций. Со временем проект перерос первоначальные рамки и превратился в обширную систему архивов, содержащую самостоятельные категории визуальных элементов.
 
-PROJECT
+[Каталоги](#каталоги) · [Персонажи](#персонажи) · [Правила](#правила) · [История создания](#история-создания) · [Результаты](#результаты)
 
-DIGITAL ROT explores themes such as:
+## Каталоги
 
-Digital decay
-Glitch culture
-Distorted memories
-Liminal spaces
-Dreamlike environments
-Lost media
-Webcore / Y2K aesthetics
-Gothic and religious imagery
-Organic and digital deterioration
-Fragmented narratives
-Experimental visual compositions
+В этой подборке 21 текстовый файл. Навигация ведёт к исходным записям. Чтобы найти конкретный образ, откройте нужную часть архива и воспользуйтесь поиском по имени или номеру.
 
-The goal is not simply to create images.
+| Раздел | Содержание |
+| --- | --- |
+| [CHARACTER](#персонажи) | Архив персонажей в десяти частях |
+| [AESTHETIC](archives/AESTHETIC_ARCHIVE.txt) | Эстетики, визуальные направления и атмосфера |
+| [CLOTHING](archives/CLOTHING_ARCHIVE.txt) | Одежда и элементы гардероба |
+| [ART STYLE](archives/ART_STYLE_ARCHIVE.txt) | Художественные стили и способы изображения |
+| [BLOCKS](archives/BLOCK_LIBRARY.txt) | Отдельные визуальные элементы |
+| [LAYOUT](archives/LAYOUT_ARCHIVE.txt) | Композиционные схемы и расположение элементов |
+| [LOCATION](archives/LOCATION_ARCHIVE.txt) | Локации и пространственные концепции |
+| [INDEPENDENT LOCATIONS](archives/INDEPENDENT%20LOCATIONS%20ARCHIVE.txt) | Самостоятельные локации |
+| [TRANSPORT](archives/TRANSPORT_ARCHIVE.txt) | Транспорт |
 
-The goal is to create connections between them.
+### Персонажи
 
-ARCHIVE
+| Часть | Номера | Часть | Номера |
+| --- | --- | --- | --- |
+| [01](archives/characters/CHARACTER_ARCHIVE_PART1.txt) | #001–025 | [06](archives/characters/CHARACTER_ARCHIVE_PART6.txt) | #126–150 |
+| [02](archives/characters/CHARACTER_ARCHIVE_PART2.txt) | #026–050 | [07](archives/characters/CHARACTER_ARCHIVE_PART7.txt) | #151–175 |
+| [03](archives/characters/CHARACTER_ARCHIVE_PART3.txt) | #051–075 | [08](archives/characters/CHARACTER_ARCHIVE_PART8.txt) | #176–200 |
+| [04](archives/characters/CHARACTER_ARCHIVE_PART4.txt) | #076–100 | [09](archives/characters/CHARACTER_ARCHIVE_PART9.txt) | #201–225 |
+| [05](archives/characters/CHARACTER_ARCHIVE_PART5.txt) | #101–125 | [10](archives/characters/CHARACTER_ARCHIVE_PART10.txt) | #226–249 |
 
-The project is built around several interconnected archives.
+### Правила
 
-CHARACTER ARCHIVE
+- [Создание и организация комбинаций](rules/COMBINATIONS_ARCHIVE_RULES.txt)
+- [Структура записей о персонажах](rules/CHARACTER_ARCHIVE_RULES_%26_STRUCTURE.txt)
+- [Структура записей об эстетиках](rules/AESTHETIC_ARCHIVE_RULES_%26_STRUCTURE.txt)
 
-A collection of characters used as the primary narrative and visual elements of DIGITAL ROT.
+## История создания
 
-Characters may exist independently or become part of larger visual combinations.
+Проект вырос из ранних экспериментов с визуальными сочетаниями. Ещё до появления DIGITAL ROT предпринимались попытки объединять различные образы, стили и эстетики.
 
-AESTHETIC ARCHIVE
+В какой-то момент возникла идея создать систему, которая позволила бы организовать этот процесс и сделать его воспроизводимым. Первоначальный принцип был достаточно простым.
 
-A collection of visual aesthetics, moods, themes, and stylistic concepts that can be combined with characters and other elements.
+> **Персонаж + эстетика = новый визуальный образ.**
 
-ART STYLE ARCHIVE
+В дальнейшем система расширялась. Появились независимые категории, правила взаимодействия компонентов, собственные архивы и принципы организации материалов. DIGITAL ROT постепенно превратился из небольшой экспериментальной задумки в масштабную творческую библиотеку.
 
-A collection of rendering and illustration approaches used when a specific visual treatment strengthens a concept.
+### Реализованные возможности
 
-TEMPLATE ARCHIVE
+Помимо девяти направлений, перечисленных в [каталогах](#каталоги), были разработаны правила организации материалов, принципы описания элементов и система их комбинирования.
 
-Reusable visual compositions and structural templates for constructing new DIGITAL ROT pieces.
+Особое внимание уделялось визуальной целостности комбинаций. Все выбранные элементы должны были формировать единую концепцию. В дальнейшем к процессу подключилась автоматизация создания комбинаций и референсов.
 
-COMBINATIONS
+## Результаты
 
-The point where the archive becomes something more.
+По оценке автора, за время работы объём документации и описаний достиг нескольких миллионов символов. В одной из зафиксированных версий архивы содержали сотни записей в нескольких категориях. В опубликованную здесь подборку вошло около 722 тысяч символов.
 
-Characters, aesthetics, templates, art styles, and concepts are combined into individual visual experiments.
+DIGITAL ROT стал полноценной системой организации творческого процесса.
 
-Every combination should have a purpose.
+### Завершение и архивирование
 
-CORE PRINCIPLE
+Основная концепция проекта реализована. Отдельный перечень нереализованных функций или задач в сохранившейся документации не зафиксирован.
 
-DIGITAL ROT is not a random collection of visual elements.
+DIGITAL ROT завершил свой первоначальный цикл разработки. Проект сохранил самостоятельную ценность как законченный эксперимент, а его материалы стали частью авторского архива. Он представляет собой ранний этап формирования собственного подхода к систематизации визуального творчества.
 
-Every strong combination should contain:
+### Возможность возобновления
 
-Concept → Interaction → Mood → Visual Logic → Meaning
+Основная разработка завершена. При этом проект допускает дальнейшее расширение архивов, добавление новых категорий и развитие существующих правил. Возобновление не является обязательным условием его завершённости.
 
-Elements should influence one another rather than simply coexist inside the same frame.
+### Период разработки
 
-A character should not merely stand inside an aesthetic.
-
-The aesthetic should change how the character is perceived.
-
-A template should not merely hold the elements.
-
-The composition should contribute to the idea.
-
-VISUAL LANGUAGE
-
-DIGITAL ROT frequently draws from:
-
-GLITCH · DREAMCORE · WEBCORE · Y2K · LOST MEDIA · LIMINAL · GOTHIC · ANGELCORE · ANALOG HORROR · MEMORY DISTORTION
-
-These are not strict boundaries.
-
-The archive is designed to evolve.
-
-STORYTELLING
-
-Not every story in DIGITAL ROT is told directly.
-
-Some pieces may contain:
-
-hidden details
-visual contradictions
-recurring symbols
-character quirks
-fragmented memories
-environmental clues
-subtle connections between unrelated pieces
-
-The viewer is not always supposed to receive the complete answer.
-
-Sometimes the archive itself may not have one.
-
-ARCHIVE STRUCTURE
-DIGITAL-ROT/
-│
-├── ARCHIVES/
-│   ├── CHARACTER-ARCHIVE
-│   ├── AESTHETIC-ARCHIVE
-│   ├── ART-STYLE-ARCHIVE
-│   └── TEMPLATE-ARCHIVE
-│
-├── COMBINATIONS/
-│
-├── CHARACTERS/
-│
-├── ART/
-│
-├── LORE/
-│
-└── README.md
-
-The structure may change as the project grows.
-
-DIGITAL ROT is an evolving archive rather than a finished system.
-
-STATUS
-
-PROJECT STATUS: ACTIVE
-
-The archive is continuously expanding, reorganizing, and mutating.
-
-New characters, aesthetics, templates, combinations, and visual experiments are added over time.
-
-DIGITAL ROT
-
-Some memories were never real.
-Some files were never deleted.
-Somewhere between the two, something remained.
-
-DIGITAL ROT
+Около двух месяцев, ориентировочно с августа по октябрь. Точные даты начала и завершения разработки пока не восстановлены.
